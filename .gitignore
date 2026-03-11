@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models - IMPORTANT: Comment these out before deployment!
+# Uncomment locally if you don't want to commit large model files
+# models/*.pkl
+# models/*.joblib
+
+# Data - IMPORTANT: Comment out if dataset is small enough for GitHub
+# Uncomment if dataset is too large (>100MB)
+# data/*.csv
+# archive/*.csv
+
+# Keep directory structure
+!data/.gitkeep
+!models/.gitkeep
+!visualizations/.gitkeep
+
+# Visualizations (optional - can be regenerated)
+visualizations/*.png
+visualizations/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment
+.env
+*.env
